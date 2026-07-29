@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Performance Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>📊 Pose-to-Performance Analyzer</h1>
+
+<h2>Push-ups Completed: {{ pushups }}</h2>
+
+<h2>Performance Score: {{ score }}/100</h2>
+
+<h2>Level: {{ level }}</h2>
+
+<h3>📅 Weekly Progress</h3>
+
+<h3>🎯 Goal</h3>
+<p>Target: 30 Push-ups</p>
+
+<h3>📈 Status</h3>
+
+<p>Keep training daily to improve your score.</p>
+
+<p>Keep improving your performance every week.</p>
+
+<br>
+
+<a href="/dashboard">
+<button>⬅ Back to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+
+</html>

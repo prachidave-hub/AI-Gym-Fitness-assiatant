@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Progress Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>📈Progress Tracker</h1>
+
+<form method="POST">
+
+<input type="number" name="weight" placeholder="Current Weight(kg)" required>
+
+<br><br>
+
+<button type="submit">Save Progress</button>
+
+</form>
+
+<h2>📋 Progress History</h2>
+
+<table border="1" cellpadding="10">
+
+<tr> 
+    <th>ID</th>
+    <th>Weight(kg)</th>
+</tr>
+
+{% for row in records %}
+
+<tr>
+    <td>{{ row[0] }}</td>
+    <td>{{ row[1] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+</div>
+</body>
+</html>

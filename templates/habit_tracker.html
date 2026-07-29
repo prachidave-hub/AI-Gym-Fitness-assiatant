@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Fitness Habit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>📅 AI Fitness Habit Tracker</h1>
+
+<form method="POST">
+
+<label>How many days did you workout this week?</label>
+
+<br><br>
+
+<input
+type="number"
+name="days"
+min="0"
+max="7"
+required>
+
+<br><br>
+
+<button type="submit">
+Check Habit
+</button>
+
+</form>
+
+{% if message %}
+
+<h2>{{ message }}</h2>
+
+{% endif %}
+
+<br>
+
+<a href="/dashboard">
+<button>⬅ Back to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+
+</html>

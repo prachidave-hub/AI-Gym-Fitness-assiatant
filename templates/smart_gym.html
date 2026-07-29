@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Gym Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>🏋️ Smart Gym Assistant</h1>
+
+<form method="POST">
+
+<label>Enter Current Heart Rate</label>
+
+<br><br>
+
+<input type="number"
+       name="heart_rate"
+       required>
+
+<br><br>
+
+<button type="submit">
+Analyze
+</button>
+
+</form>
+
+{% if advice %}
+
+<h2>{{ advice }}</h2>
+
+{% endif %}
+
+<br>
+
+<a href="/dashboard">
+<button>⬅ Back to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+
+</html>

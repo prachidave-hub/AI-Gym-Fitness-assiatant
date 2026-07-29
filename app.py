@@ -10,7 +10,7 @@ ssl._create_default_https_context = ssl._create_unverified_context
 
 app = Flask(__name__)
 CORS(app)
-client = genai.Client(api_key="AQ.Ab8RN6JW57X8_pMzHZsWOvx-hJejTZG85rF2ilSPcj6WSXKfeQ")
+client = genai.Client(api_key="YOUR_GEMINI_API_KEY")
 
 @app.route("/")
 def home():
